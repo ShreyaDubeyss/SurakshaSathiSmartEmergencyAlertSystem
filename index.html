@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Emergency Alert System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🚨 Smart Emergency Alert System</h1>
+
+
+    
+    <!-- Save Numbers -->
+    <div class="number-section">
+      <label for="momNumber">Mummy Number:</label>
+      <input type="text" id="momNumber" maxlength="10" placeholder="Enter 10 digit number">
+
+      <label for="policeNumber">Police Number:</label>
+      <input type="text" id="policeNumber" maxlength="10" placeholder="Enter 10 digit number">
+
+      <button onclick="saveNumbers()">💾 Save Numbers</button>
+    </div>
+
+    <!-- SOS Button -->
+    <button id="sosBtn">🚨 Tap Here in Emergency</button>
+
+    <!-- Extra Features -->
+    <div class="features">
+      <!-- <button onclick="startRecording()">🎤 Start Recording</button>
+      <button onclick="stopRecording()">⏹ Stop & Send Recording</button> -->
+      <button onclick="playSiren()">🔊 Play Siren</button>
+      <button onclick="stopSiren()">🔇 Stop Siren</button>
+    </div>
+<!-- 
+    <p class="note">⚡ Shake phone 3 times OR fall detection will auto-trigger SOS 🚨</p> -->
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
